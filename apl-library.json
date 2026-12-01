@@ -1,0 +1,20 @@
+{
+  "name": "dateutil",
+  "package": "python-dateutil",
+  "version": "1.0.0",
+  "title": "مكتبة dateutil — حسابات التواريخ والأوقات المتقدمة للغة APL",
+  "description": "حسابات التواريخ والأوقات المتقدمة. كلمات عربية للغة APL تلف حزمة dateutil.",
+  "entry": "dateutil_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-dateutil"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dateutil"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dateutil"
+}
