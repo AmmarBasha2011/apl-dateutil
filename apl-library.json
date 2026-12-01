@@ -1,7 +1,7 @@
 {
   "name": "dateutil",
   "package": "python-dateutil",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "مكتبة dateutil — حسابات التواريخ والأوقات المتقدمة للغة APL",
   "description": "حسابات التواريخ والأوقات المتقدمة. كلمات عربية للغة APL تلف حزمة dateutil.",
   "entry": "dateutil_funcs.py",
